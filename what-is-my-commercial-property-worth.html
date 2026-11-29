@@ -34,6 +34,59 @@ table.calc tr.total td{font-weight:700;background:#fbfaf7;}
 <div class="hero-actions"><a class="btn btn-primary" href="#valuation-form">Get My Valuation</a><a class="btn btn-outline" href="tel:+15616374559">Call or Text Direct</a></div>
 </div></section>
 
+<section><div class="wrap split form-first">
+<div>
+<span class="label">Who You Are Dealing With</span>
+<h2>You get the broker, not a coordinator.</h2>
+<p>Damara Cohn is the broker-owner of Mangrove Realty, Inc., a licensed Florida real estate broker since 2002, with 25+ years in the business and over 36 years in Florida. Commercial sales from Pompano Beach to West Palm Beach, with a heavy focus on Delray Beach.</p>
+<p>No committee, no institutional layer, no transaction desk. You talk to the person who will actually run the sale.</p>
+<p><a href="tel:+15616374559">(561) 637-4559</a></p>
+</div>
+
+<div id="valuation-form" class="idx-box">
+<span class="label">Request a Valuation</span>
+<h2>Free, no obligation.</h2>
+<p>Tell me about the building and I will come back to you directly with a real number and the reasoning behind it.</p>
+<form id="valform">
+<label for="vname">Your name</label>
+<input type="text" id="vname" name="name" required>
+<label for="vemail">Email</label>
+<input type="email" id="vemail" name="email" required>
+<label for="vphone">Phone</label>
+<input type="tel" id="vphone" name="phone" required>
+<label for="vaddress">Property address</label>
+<input type="text" id="vaddress" name="property_address" required>
+<label for="vtype">Property type</label>
+<select id="vtype" name="property_type">
+<option value="">Select one</option>
+<option>Multifamily</option>
+<option>Retail / strip center</option>
+<option>Industrial or flex</option>
+<option>Triple net (NNN)</option>
+<option>Office</option>
+<option>Medical</option>
+<option>Self storage</option>
+<option>Land</option>
+<option>Mixed use</option>
+<option>Other</option>
+</select>
+<label for="vtimeline">Timeline</label>
+<select id="vtimeline" name="timeline">
+<option value="">Select one</option>
+<option>Ready now</option>
+<option>Next 3-6 months</option>
+<option>Next 6-12 months</option>
+<option>Just want to know the number</option>
+</select>
+<label for="vnotes">Anything else about the property</label>
+<textarea id="vnotes" name="notes"></textarea>
+<button type="submit">Request My Valuation</button>
+</form>
+<div id="form-status"></div>
+<p class="formnote">This is a broker opinion of value, not a certified appraisal, and nothing here is tax or legal advice. Your information is not sold or added to a mass mailing list.</p>
+</div>
+</div></section>
+
 <section><div class="wrap">
 <span class="label">The Core Math</span>
 <h2>Net operating income divided by cap rate equals value.</h2>
@@ -96,59 +149,6 @@ table.calc tr.total td{font-weight:700;background:#fbfaf7;}
 <p style="margin-top:20px;"><a href="/selling-commercial-property-by-building-type">What buyers ask to see for each building type: the seller's guide &rarr;</a></p>
 </div></section>
 
-<section><div class="wrap split">
-<div>
-<span class="label">Who You Are Dealing With</span>
-<h2>You get the broker, not a coordinator.</h2>
-<p>Damara Cohn is the broker-owner of Mangrove Realty, Inc., a licensed Florida real estate broker since 2002, with 25+ years in the business and over 36 years in Florida. Commercial sales from Pompano Beach to West Palm Beach, with a heavy focus on Delray Beach.</p>
-<p>No committee, no institutional layer, no transaction desk. You talk to the person who will actually run the sale.</p>
-<p><a href="tel:+15616374559">(561) 637-4559</a></p>
-</div>
-
-<div id="valuation-form" class="idx-box">
-<span class="label">Request a Valuation</span>
-<h2>Free, no obligation.</h2>
-<p>Tell me about the building and I will come back to you directly with a real number and the reasoning behind it.</p>
-<form id="valform">
-<label for="vname">Your name</label>
-<input type="text" id="vname" name="name" required>
-<label for="vemail">Email</label>
-<input type="email" id="vemail" name="email" required>
-<label for="vphone">Phone</label>
-<input type="tel" id="vphone" name="phone" required>
-<label for="vaddress">Property address</label>
-<input type="text" id="vaddress" name="property_address" required>
-<label for="vtype">Property type</label>
-<select id="vtype" name="property_type">
-<option value="">Select one</option>
-<option>Multifamily</option>
-<option>Retail / strip center</option>
-<option>Industrial or flex</option>
-<option>Triple net (NNN)</option>
-<option>Office</option>
-<option>Medical</option>
-<option>Self storage</option>
-<option>Land</option>
-<option>Mixed use</option>
-<option>Other</option>
-</select>
-<label for="vtimeline">Timeline</label>
-<select id="vtimeline" name="timeline">
-<option value="">Select one</option>
-<option>Ready now</option>
-<option>Next 3-6 months</option>
-<option>Next 6-12 months</option>
-<option>Just want to know the number</option>
-</select>
-<label for="vnotes">Anything else about the property</label>
-<textarea id="vnotes" name="notes"></textarea>
-<button type="submit">Request My Valuation</button>
-</form>
-<div id="form-status"></div>
-<p class="formnote">This is a broker opinion of value, not a certified appraisal, and nothing here is tax or legal advice. Your information is not sold or added to a mass mailing list.</p>
-</div>
-</div></section>
-
 <section id="faq"><div class="wrap">
 <span class="label">Common Questions</span>
 <h2>Commercial property valuation: common questions</h2>
@@ -173,6 +173,13 @@ table.calc tr.total td{font-weight:700;background:#fbfaf7;}
 
 <h3>Will asking for a valuation obligate me to list?</h3>
 <p>No. A large share of owners who ask are deciding between selling, refinancing and holding. If a refinance makes more sense than a sale, that is what you will be told, and an introduction to a lender can be arranged.</p>
+</div></section>
+
+<section><div class="wrap">
+<span class="label">Ready When You Are</span>
+<h2>Want a real number on your building?</h2>
+<p>Tell me about the property and I will come back to you directly with a value and the reasoning behind it.</p>
+<div class="hero-actions"><a class="btn btn-primary" href="#valuation-form">Request My Valuation</a><a class="btn btn-outline" href="tel:+15616374559">Call or Text (561) 637-4559</a></div>
 </div></section>
 
 <section><div class="wrap">
